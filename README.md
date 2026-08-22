@@ -1,3 +1,4 @@
+
 # HR & Payroll Gateway — Backend
 
 Node.js + Express + MongoDB backend covering employee management, salary
@@ -86,3 +87,6 @@ All routes are prefixed `/api`. Protected routes require `Authorization: Bearer 
   field-level encryption at rest for a real deployment.
 - MongoDB indexes are defined on the schemas; run this against a replica-set or Atlas cluster in production
   for durability.
+
+
+
